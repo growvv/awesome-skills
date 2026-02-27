@@ -1,0 +1,4 @@
+interface:
+  display_name: "XiaoHongShu Comment"
+  short_description: "Randomly comment on XiaoHongShu home feed posts."
+  default_prompt: "Use $xiaohongshu-comment to pick one random home feed post and publish one approved comment."

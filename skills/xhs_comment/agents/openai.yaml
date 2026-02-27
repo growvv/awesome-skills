@@ -1,0 +1,4 @@
+interface:
+  display_name: "XHS Universal"
+  short_description: "Comment, browse-comment, and post on XiaoHongShu via VibeSurf."
+  default_prompt: "Use $xhs_comment to comment a target user, browse and comment recommendations, or draft/publish a XiaoHongShu post."
