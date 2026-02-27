@@ -1,0 +1,2 @@
+# Optional dependency for `scripts/openclaw_campaign.py` fallback image generation.
+Pillow>=10.0.0

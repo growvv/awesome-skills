@@ -1,0 +1,4 @@
+interface:
+  display_name: "XiaoHongShu Ops"
+  short_description: "Browse, comment, auto-reply comments/DM, and publish on XiaoHongShu."
+  default_prompt: "Use $xiaohongshu-ops to browse feeds, post comments, auto-reply to comments or private messages, and publish a XiaoHongShu post with dry-run first."

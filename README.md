@@ -8,6 +8,7 @@ Standalone OpenClaw/Codex skills extracted for XiaoHongShu automation.
 awesome-skills/
   skills/
     xiaohongshu-comment/
+    xiaohongshu-ops/
     xhs_comment/
 ```
 
@@ -36,6 +37,16 @@ awesome-skills/
 ./skills/xhs_comment/scripts/check_dependencies.sh
 ```
 
+### 3) `xiaohongshu-ops`
+
+- General XiaoHongShu operations via `mcporter + xiaohongshu-mcp`
+- Includes feed browse/search, random comments, comment replies, DM auto-reply, image/video publish, and campaign helper
+- Dependency check:
+
+```bash
+./skills/xiaohongshu-ops/scripts/check_dependencies.sh
+```
+
 ## Install Into OpenClaw
 
 Copy a skill folder into your OpenClaw skills directory:
@@ -43,6 +54,7 @@ Copy a skill folder into your OpenClaw skills directory:
 ```bash
 cp -R ./skills/xiaohongshu-comment ~/.openclaw/skills/
 cp -R ./skills/xhs_comment ~/.openclaw/skills/
+cp -R ./skills/xiaohongshu-ops ~/.openclaw/skills/
 ```
 
 Then verify:
@@ -50,6 +62,7 @@ Then verify:
 ```bash
 openclaw skills info xiaohongshu-comment
 openclaw skills info xhs_comment
+openclaw skills info xiaohongshu-ops
 ```
 
 ## Notes
